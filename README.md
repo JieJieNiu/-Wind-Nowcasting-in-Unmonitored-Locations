@@ -99,7 +99,7 @@ For requesting the processed dataset we use, please contact s.mehrkanoon@uu.nl f
 ## Citation
 If you use this code, please cite
 ```
-@misc{Jie Shi, Siamak Mehrkanoon,
+Jie Shi, Siamak Mehrkanoon,
 A diffusion-contrastive graph neural network with virtual nodes for wind nowcasting in unmonitored locations,
 International Journal of Applied Earth Observation and Geoinformation,
 Volume 155,
@@ -107,7 +107,7 @@ Volume 155,
 105708,
 ISSN 1569-8432,
 https://doi.org/10.1016/j.jag.2026.105708.
-(https://www.sciencedirect.com/science/article/pii/S1569843226006242)}, 
+(https://www.sciencedirect.com/science/article/pii/S1569843226006242)
 ```
 
 ---
