@@ -1,4 +1,4 @@
-#  ContraVirt: Wind Nowcasting in Unobserved Regions
+#  ContraVirt: Wind Nowcasting in Unmonitored locations
 
 ##  Introduction
 **ContraVirt** is a framework for **wind forecasting in regions without meteorological stations**.  
@@ -17,7 +17,7 @@ It integrates **real stations** with **virtual nodes** (representing unobserved 
 
 ##  Installation
 ```bash
-git clone https://github.com/JieJieNiu/-Wind-nocasting-in Unobserved-Regions.git
+git clone https://github.com/JieJieNiu/-Wind-nocasting-in-Unmonitored-Locations.git
 pip install -r requirements.txt
 ```
 ---
@@ -99,14 +99,15 @@ For requesting the processed dataset we use, please contact s.mehrkanoon@uu.nl f
 ## Citation
 If you use this code, please cite
 ```
-@misc{shi2026diffusioncontrastivegraphneuralnetwork,
-      title={A Diffusion-Contrastive Graph Neural Network with Virtual Nodes for Wind Nowcasting in Unobserved Regions}, 
-      author={Jie Shi and Siamak Mehrkanoon},
-      year={2026},
-      eprint={2604.10328},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2604.10328}, 
+@misc{Jie Shi, Siamak Mehrkanoon,
+A diffusion-contrastive graph neural network with virtual nodes for wind nowcasting in unmonitored locations,
+International Journal of Applied Earth Observation and Geoinformation,
+Volume 155,
+2026,
+105708,
+ISSN 1569-8432,
+https://doi.org/10.1016/j.jag.2026.105708.
+(https://www.sciencedirect.com/science/article/pii/S1569843226006242)}, 
 }
 
 ```
