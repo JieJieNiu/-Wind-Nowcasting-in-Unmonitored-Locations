@@ -108,8 +108,6 @@ Volume 155,
 ISSN 1569-8432,
 https://doi.org/10.1016/j.jag.2026.105708.
 (https://www.sciencedirect.com/science/article/pii/S1569843226006242)}, 
-}
-
 ```
 
 ---
